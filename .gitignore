@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local environment and data
+.env
+*.db
+*.sqlite3
+backend/storage/
+backend/.env
+backend/.data_encryption_key
+
+# OS shortcuts
+*.lnk
+
+# Build output
+frontend/dist/
+frontend/.vite/
+coverage/
+*.tsbuildinfo
+
+# OS
+.DS_Store
+Thumbs.db

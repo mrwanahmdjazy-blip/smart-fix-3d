@@ -1,0 +1,1525 @@
+[
+  {
+    "slug": "apple-iphone-13",
+    "file": "apple-iphone-13.glb",
+    "nodes": [
+      "frame",
+      "mid_frame",
+      "back_glass",
+      "display",
+      "battery",
+      "logic_board",
+      "rear_camera",
+      "front_camera",
+      "charging_port",
+      "speaker",
+      "wireless_coil"
+    ],
+    "polygons": 44304,
+    "vertices": 22492,
+    "bytes": 1082832,
+    "sha256": "4d0c62f88a3ebac5338c6959a0fcc3be43c339eee2bb2a91743506c8812a772e",
+    "bounds": {
+      "min": [
+        -0.514,
+        -1.14,
+        -0.141
+      ],
+      "max": [
+        0.514,
+        1.01,
+        0.099
+      ]
+    }
+  },
+  {
+    "slug": "apple-iphone-14",
+    "file": "apple-iphone-14.glb",
+    "nodes": [
+      "frame",
+      "mid_frame",
+      "back_glass",
+      "display",
+      "battery",
+      "logic_board",
+      "rear_camera",
+      "front_camera",
+      "charging_port",
+      "speaker",
+      "wireless_coil"
+    ],
+    "polygons": 44304,
+    "vertices": 22492,
+    "bytes": 1082828,
+    "sha256": "1a2e68f4368e501ec6d31f5c56f45ce0d60c5b888bae679d98a5b55cf2e9ffe5",
+    "bounds": {
+      "min": [
+        -0.514,
+        -1.151,
+        -0.141
+      ],
+      "max": [
+        0.514,
+        1.02,
+        0.099
+      ]
+    }
+  },
+  {
+    "slug": "apple-iphone-15",
+    "file": "apple-iphone-15.glb",
+    "nodes": [
+      "frame",
+      "mid_frame",
+      "back_glass",
+      "display",
+      "battery",
+      "logic_board",
+      "rear_camera",
+      "front_camera",
+      "charging_port",
+      "speaker",
+      "wireless_coil"
+    ],
+    "polygons": 44200,
+    "vertices": 22436,
+    "bytes": 1080212,
+    "sha256": "10039653367747ef80a0f223e3ba68857094c485390a5327a83e94d8eac91c57",
+    "bounds": {
+      "min": [
+        -0.514,
+        -1.151,
+        -0.136
+      ],
+      "max": [
+        0.514,
+        1.02,
+        0.096
+      ]
+    }
+  },
+  {
+    "slug": "apple-iphone-15-pro",
+    "file": "apple-iphone-15-pro.glb",
+    "nodes": [
+      "frame",
+      "mid_frame",
+      "back_glass",
+      "display",
+      "battery",
+      "logic_board",
+      "rear_camera",
+      "front_camera",
+      "charging_port",
+      "speaker",
+      "wireless_coil"
+    ],
+    "polygons": 49096,
+    "vertices": 24898,
+    "bytes": 1198048,
+    "sha256": "c6aa2e969c813f232a569cafbd7841f8f0839896159be69a0908338392851943",
+    "bounds": {
+      "min": [
+        -0.514,
+        -1.151,
+        -0.141
+      ],
+      "max": [
+        0.514,
+        1.02,
+        0.099
+      ]
+    }
+  },
+  {
+    "slug": "apple-iphone-16",
+    "file": "apple-iphone-16.glb",
+    "nodes": [
+      "frame",
+      "mid_frame",
+      "back_glass",
+      "display",
+      "battery",
+      "logic_board",
+      "rear_camera",
+      "front_camera",
+      "charging_port",
+      "speaker",
+      "wireless_coil"
+    ],
+    "polygons": 44200,
+    "vertices": 22436,
+    "bytes": 1080216,
+    "sha256": "8902adf39282f44caf04b679a5b156001a472cbb76254d03f7f5eab0445e8cb7",
+    "bounds": {
+      "min": [
+        -0.514,
+        -1.163,
+        -0.138
+      ],
+      "max": [
+        0.514,
+        1.03,
+        0.097
+      ]
+    }
+  },
+  {
+    "slug": "samsung-galaxy-s21-5g",
+    "file": "samsung-galaxy-s21-5g.glb",
+    "nodes": [
+      "frame",
+      "mid_frame",
+      "back_glass",
+      "display",
+      "battery",
+      "logic_board",
+      "rear_camera",
+      "front_camera",
+      "charging_port",
+      "speaker",
+      "wireless_coil"
+    ],
+    "polygons": 48896,
+    "vertices": 24792,
+    "bytes": 1193132,
+    "sha256": "3861ae422b9430ede6578c419a23b9f32b9ad638065656828adcf418f8e54164",
+    "bounds": {
+      "min": [
+        -0.514,
+        -1.163,
+        -0.135
+      ],
+      "max": [
+        0.514,
+        1.04,
+        0.095
+      ]
+    }
+  },
+  {
+    "slug": "samsung-galaxy-s23-5g",
+    "file": "samsung-galaxy-s23-5g.glb",
+    "nodes": [
+      "frame",
+      "mid_frame",
+      "back_glass",
+      "display",
+      "battery",
+      "logic_board",
+      "rear_camera",
+      "front_camera",
+      "charging_port",
+      "speaker",
+      "wireless_coil"
+    ],
+    "polygons": 48896,
+    "vertices": 24792,
+    "bytes": 1193140,
+    "sha256": "ac03778c5f411b6277e317d06d39d7d2829c937494462af6d2d9d13d9146f4f9",
+    "bounds": {
+      "min": [
+        -0.504,
+        -1.14,
+        -0.135
+      ],
+      "max": [
+        0.504,
+        1.02,
+        0.095
+      ]
+    }
+  },
+  {
+    "slug": "samsung-galaxy-s24-5g",
+    "file": "samsung-galaxy-s24-5g.glb",
+    "nodes": [
+      "frame",
+      "mid_frame",
+      "back_glass",
+      "display",
+      "battery",
+      "logic_board",
+      "rear_camera",
+      "front_camera",
+      "charging_port",
+      "speaker",
+      "wireless_coil"
+    ],
+    "polygons": 48896,
+    "vertices": 24792,
+    "bytes": 1193140,
+    "sha256": "155e43c0d7c7d0733000641a03d7dff6881aa5844b121240941f005dcd84b24c",
+    "bounds": {
+      "min": [
+        -0.504,
+        -1.14,
+        -0.133
+      ],
+      "max": [
+        0.504,
+        1.02,
+        0.094
+      ]
+    }
+  },
+  {
+    "slug": "samsung-galaxy-a54-5g",
+    "file": "samsung-galaxy-a54-5g.glb",
+    "nodes": [
+      "frame",
+      "mid_frame",
+      "back_glass",
+      "display",
+      "battery",
+      "logic_board",
+      "rear_camera",
+      "front_camera",
+      "charging_port",
+      "speaker",
+      "wireless_coil"
+    ],
+    "polygons": 48896,
+    "vertices": 24792,
+    "bytes": 1193140,
+    "sha256": "804adf8f144360f761693e1e2c5240f146dd6b4fffcd037d8d38faa436ff9436",
+    "bounds": {
+      "min": [
+        -0.514,
+        -1.197,
+        -0.138
+      ],
+      "max": [
+        0.514,
+        1.082,
+        0.097
+      ]
+    }
+  },
+  {
+    "slug": "google-pixel-6",
+    "file": "google-pixel-6.glb",
+    "nodes": [
+      "frame",
+      "mid_frame",
+      "back_glass",
+      "display",
+      "battery",
+      "logic_board",
+      "rear_camera",
+      "front_camera",
+      "charging_port",
+      "speaker",
+      "wireless_coil"
+    ],
+    "polygons": 44096,
+    "vertices": 22380,
+    "bytes": 1077640,
+    "sha256": "1b1421c4e781274408222993e05c606f8d4c7ea230a5e4d6c42cfccf5a780a06",
+    "bounds": {
+      "min": [
+        -0.514,
+        -1.186,
+        -0.139
+      ],
+      "max": [
+        0.514,
+        1.05,
+        0.098
+      ]
+    }
+  },
+  {
+    "slug": "google-pixel-7",
+    "file": "google-pixel-7.glb",
+    "nodes": [
+      "frame",
+      "mid_frame",
+      "back_glass",
+      "display",
+      "battery",
+      "logic_board",
+      "rear_camera",
+      "front_camera",
+      "charging_port",
+      "speaker",
+      "wireless_coil"
+    ],
+    "polygons": 44096,
+    "vertices": 22380,
+    "bytes": 1077640,
+    "sha256": "334cb465e5157de1a773d43b0b62387e51a824b4b284704a4a0c512489475b6c",
+    "bounds": {
+      "min": [
+        -0.514,
+        -1.151,
+        -0.139
+      ],
+      "max": [
+        0.514,
+        1.02,
+        0.098
+      ]
+    }
+  },
+  {
+    "slug": "google-pixel-8",
+    "file": "google-pixel-8.glb",
+    "nodes": [
+      "frame",
+      "mid_frame",
+      "back_glass",
+      "display",
+      "battery",
+      "logic_board",
+      "rear_camera",
+      "front_camera",
+      "charging_port",
+      "speaker",
+      "wireless_coil"
+    ],
+    "polygons": 44096,
+    "vertices": 22380,
+    "bytes": 1077656,
+    "sha256": "c3e4d9c1494b1249db1dad9c722c0f75e65ed323bbcb3a6f6d916841f2fe0a1a",
+    "bounds": {
+      "min": [
+        -0.504,
+        -1.129,
+        -0.138
+      ],
+      "max": [
+        0.504,
+        1.0,
+        0.097
+      ]
+    }
+  },
+  {
+    "slug": "xiaomi-redmi-note-13",
+    "file": "xiaomi-redmi-note-13.glb",
+    "nodes": [
+      "frame",
+      "mid_frame",
+      "back_glass",
+      "display",
+      "battery",
+      "logic_board",
+      "rear_camera",
+      "front_camera",
+      "charging_port",
+      "speaker",
+      "wireless_coil"
+    ],
+    "polygons": 48832,
+    "vertices": 24758,
+    "bytes": 1191560,
+    "sha256": "2a239161dc7748031c98d1a13f8e44cab650056cf5c246af1ef7b2361018579e",
+    "bounds": {
+      "min": [
+        -0.524,
+        -1.22,
+        -0.136
+      ],
+      "max": [
+        0.524,
+        1.081,
+        0.096
+      ]
+    }
+  },
+  {
+    "slug": "oneplus-11-5g",
+    "file": "oneplus-11-5g.glb",
+    "nodes": [
+      "frame",
+      "mid_frame",
+      "back_glass",
+      "display",
+      "battery",
+      "logic_board",
+      "rear_camera",
+      "front_camera",
+      "charging_port",
+      "speaker",
+      "wireless_coil"
+    ],
+    "polygons": 50980,
+    "vertices": 25834,
+    "bytes": 1243152,
+    "sha256": "56fc013621ebf92be3cacd48dff4778f1b3effc2fafc040a17cbe9bffab40af0",
+    "bounds": {
+      "min": [
+        -0.519,
+        -1.197,
+        -0.147
+      ],
+      "max": [
+        0.519,
+        1.06,
+        0.097
+      ]
+    }
+  },
+  {
+    "slug": "huawei-p30",
+    "file": "huawei-p30.glb",
+    "nodes": [
+      "frame",
+      "mid_frame",
+      "back_glass",
+      "display",
+      "battery",
+      "logic_board",
+      "rear_camera",
+      "front_camera",
+      "charging_port",
+      "speaker",
+      "wireless_coil"
+    ],
+    "polygons": 48936,
+    "vertices": 24814,
+    "bytes": 1194136,
+    "sha256": "70f6e37f502fee8b7d385960723a975589d79dd38692a07d4ca29791f7a5c19a",
+    "bounds": {
+      "min": [
+        -0.509,
+        -1.174,
+        -0.133
+      ],
+      "max": [
+        0.509,
+        1.04,
+        0.094
+      ]
+    }
+  },
+  {
+    "slug": "dell-xps-13-9310",
+    "file": "dell-xps-13-9310.glb",
+    "nodes": [
+      "chassis",
+      "screen_lid",
+      "display_panel",
+      "hinge",
+      "keyboard",
+      "trackpad",
+      "speakers",
+      "battery",
+      "motherboard",
+      "cpu",
+      "gpu",
+      "ram",
+      "ssd",
+      "cooling_fan",
+      "heat_pipes"
+    ],
+    "polygons": 45168,
+    "vertices": 23608,
+    "bytes": 1122524,
+    "sha256": "6735f4dab887d1664adf40e7f8459a1c500eb42380886428a172773626b8fdec",
+    "bounds": {
+      "min": [
+        -1.604,
+        -0.012,
+        -1.049
+      ],
+      "max": [
+        1.607,
+        2.08,
+        1.021
+      ]
+    }
+  },
+  {
+    "slug": "lenovo-thinkpad-t14-gen-2",
+    "file": "lenovo-thinkpad-t14-gen-2.glb",
+    "nodes": [
+      "chassis",
+      "screen_lid",
+      "display_panel",
+      "hinge",
+      "keyboard",
+      "trackpad",
+      "speakers",
+      "battery",
+      "motherboard",
+      "cpu",
+      "gpu",
+      "ram",
+      "ssd",
+      "cooling_fan",
+      "heat_pipes"
+    ],
+    "polygons": 45660,
+    "vertices": 23866,
+    "bytes": 1134576,
+    "sha256": "e485cbc90e1bb673727d9d9c5054cebbcbc766c82be027bb6c11e530c25db060",
+    "bounds": {
+      "min": [
+        -1.621,
+        -0.012,
+        -1.129
+      ],
+      "max": [
+        1.624,
+        2.08,
+        1.099
+      ]
+    }
+  },
+  {
+    "slug": "hp-elitebook-840-g8",
+    "file": "hp-elitebook-840-g8.glb",
+    "nodes": [
+      "chassis",
+      "screen_lid",
+      "display_panel",
+      "hinge",
+      "keyboard",
+      "trackpad",
+      "speakers",
+      "battery",
+      "motherboard",
+      "cpu",
+      "gpu",
+      "ram",
+      "ssd",
+      "cooling_fan",
+      "heat_pipes"
+    ],
+    "polygons": 45168,
+    "vertices": 23608,
+    "bytes": 1122532,
+    "sha256": "56ac0a7297b50188ddeeafea16fb64b871c097bfa4d8c03dbf11bd6fa06d30de",
+    "bounds": {
+      "min": [
+        -1.621,
+        -0.012,
+        -1.083
+      ],
+      "max": [
+        1.624,
+        2.08,
+        1.054
+      ]
+    }
+  },
+  {
+    "slug": "apple-macbook-air-m2",
+    "file": "apple-macbook-air-m2.glb",
+    "nodes": [
+      "chassis",
+      "screen_lid",
+      "display_panel",
+      "hinge",
+      "keyboard",
+      "trackpad",
+      "speakers",
+      "battery",
+      "motherboard",
+      "cpu",
+      "gpu",
+      "ram",
+      "ssd",
+      "cooling_fan",
+      "heat_pipes"
+    ],
+    "polygons": 45260,
+    "vertices": 23656,
+    "bytes": 1124776,
+    "sha256": "99107e83eccb544a8663e3c036c7404d434e9a2fb7ba63bf686b35d6286f975d",
+    "bounds": {
+      "min": [
+        -1.554,
+        -0.012,
+        -0.98
+      ],
+      "max": [
+        1.557,
+        2.037,
+        0.955
+      ]
+    }
+  },
+  {
+    "slug": "apple-macbook-pro-14-m3",
+    "file": "apple-macbook-pro-14-m3.glb",
+    "nodes": [
+      "chassis",
+      "screen_lid",
+      "display_panel",
+      "hinge",
+      "keyboard",
+      "trackpad",
+      "speakers",
+      "battery",
+      "motherboard",
+      "cpu",
+      "gpu",
+      "ram",
+      "ssd",
+      "cooling_fan",
+      "heat_pipes"
+    ],
+    "polygons": 45260,
+    "vertices": 23656,
+    "bytes": 1124744,
+    "sha256": "235e1dc3bb72152d491f6df7a65e782c9b5f7d7557165bc7d659c0de46eadc91",
+    "bounds": {
+      "min": [
+        -1.654,
+        -0.013,
+        -1.14
+      ],
+      "max": [
+        1.657,
+        2.124,
+        1.11
+      ]
+    }
+  },
+  {
+    "slug": "dell-xps-15-9520",
+    "file": "dell-xps-15-9520.glb",
+    "nodes": [
+      "chassis",
+      "screen_lid",
+      "display_panel",
+      "hinge",
+      "keyboard",
+      "trackpad",
+      "speakers",
+      "battery",
+      "motherboard",
+      "cpu",
+      "gpu",
+      "ram",
+      "ssd",
+      "cooling_fan",
+      "heat_pipes"
+    ],
+    "polygons": 45168,
+    "vertices": 23608,
+    "bytes": 1122504,
+    "sha256": "983f3c8b836211444c494acf3d5bded8bab3cfab77086fedd8cf76be21cb1c04",
+    "bounds": {
+      "min": [
+        -1.838,
+        -0.014,
+        -1.231
+      ],
+      "max": [
+        1.841,
+        2.321,
+        1.199
+      ]
+    }
+  },
+  {
+    "slug": "lenovo-ideapad-5-15",
+    "file": "lenovo-ideapad-5-15.glb",
+    "nodes": [
+      "chassis",
+      "screen_lid",
+      "display_panel",
+      "hinge",
+      "keyboard",
+      "trackpad",
+      "speakers",
+      "battery",
+      "motherboard",
+      "cpu",
+      "gpu",
+      "ram",
+      "ssd",
+      "cooling_fan",
+      "heat_pipes"
+    ],
+    "polygons": 45168,
+    "vertices": 23608,
+    "bytes": 1122520,
+    "sha256": "05b257de9255710a1b1a49f6bf6cd7a2c095557d6905418f437563c1967eacf5",
+    "bounds": {
+      "min": [
+        -1.805,
+        -0.014,
+        -1.208
+      ],
+      "max": [
+        1.808,
+        2.278,
+        1.177
+      ]
+    }
+  },
+  {
+    "slug": "hp-pavilion-15",
+    "file": "hp-pavilion-15.glb",
+    "nodes": [
+      "chassis",
+      "screen_lid",
+      "display_panel",
+      "hinge",
+      "keyboard",
+      "trackpad",
+      "speakers",
+      "battery",
+      "motherboard",
+      "cpu",
+      "gpu",
+      "ram",
+      "ssd",
+      "cooling_fan",
+      "heat_pipes"
+    ],
+    "polygons": 45168,
+    "vertices": 23608,
+    "bytes": 1122512,
+    "sha256": "e13c1a86e48d812762cc1c707a69f21715bc561af72be32d5573fa0bfc8a688b",
+    "bounds": {
+      "min": [
+        -1.805,
+        -0.014,
+        -1.22
+      ],
+      "max": [
+        1.808,
+        2.3,
+        1.188
+      ]
+    }
+  },
+  {
+    "slug": "asus-vivobook-15",
+    "file": "asus-vivobook-15.glb",
+    "nodes": [
+      "chassis",
+      "screen_lid",
+      "display_panel",
+      "hinge",
+      "keyboard",
+      "trackpad",
+      "speakers",
+      "battery",
+      "motherboard",
+      "cpu",
+      "gpu",
+      "ram",
+      "ssd",
+      "cooling_fan",
+      "heat_pipes"
+    ],
+    "polygons": 45168,
+    "vertices": 23608,
+    "bytes": 1122520,
+    "sha256": "4524f1e2652bfb170cceeab0d6f02b8a37102db71155d1ff7ffb2b2040a3409d",
+    "bounds": {
+      "min": [
+        -1.805,
+        -0.014,
+        -1.208
+      ],
+      "max": [
+        1.808,
+        2.278,
+        1.177
+      ]
+    }
+  },
+  {
+    "slug": "acer-aspire-5",
+    "file": "acer-aspire-5.glb",
+    "nodes": [
+      "chassis",
+      "screen_lid",
+      "display_panel",
+      "hinge",
+      "keyboard",
+      "trackpad",
+      "speakers",
+      "battery",
+      "motherboard",
+      "cpu",
+      "gpu",
+      "ram",
+      "ssd",
+      "cooling_fan",
+      "heat_pipes"
+    ],
+    "polygons": 45168,
+    "vertices": 23608,
+    "bytes": 1122520,
+    "sha256": "73850ca4961cc9d1ad95ac7d715318ac812b71d25f45f7fdbfaac06f873ed3a0",
+    "bounds": {
+      "min": [
+        -1.821,
+        -0.014,
+        -1.22
+      ],
+      "max": [
+        1.825,
+        2.3,
+        1.188
+      ]
+    }
+  },
+  {
+    "slug": "microsoft-surface-laptop-5",
+    "file": "microsoft-surface-laptop-5.glb",
+    "nodes": [
+      "chassis",
+      "screen_lid",
+      "display_panel",
+      "hinge",
+      "keyboard",
+      "trackpad",
+      "speakers",
+      "battery",
+      "motherboard",
+      "cpu",
+      "gpu",
+      "ram",
+      "ssd",
+      "cooling_fan",
+      "heat_pipes"
+    ],
+    "polygons": 45168,
+    "vertices": 23608,
+    "bytes": 1122528,
+    "sha256": "d37e63841f2ea951cecd44e99ee96ce038b9dc219b52f2369705d0ef27fc2fd8",
+    "bounds": {
+      "min": [
+        -1.671,
+        -0.014,
+        -1.117
+      ],
+      "max": [
+        1.674,
+        2.365,
+        1.088
+      ]
+    }
+  },
+  {
+    "slug": "toyota-corolla-2018-2021",
+    "file": "toyota-corolla-2018-2021.glb",
+    "nodes": [
+      "body",
+      "windows",
+      "wheels",
+      "brake_discs",
+      "engine_block",
+      "radiator",
+      "coolant_reservoir",
+      "battery_12v",
+      "alternator",
+      "transmission",
+      "exhaust",
+      "front_suspension",
+      "steering_rack",
+      "interior"
+    ],
+    "polygons": 116594,
+    "vertices": 59207,
+    "bytes": 2833368,
+    "sha256": "1e8f8539f140761ac2b2a50a3b92a6d140ff23704224a366f66582f976485781",
+    "bounds": {
+      "min": [
+        -2.27,
+        -0.016,
+        -1.015
+      ],
+      "max": [
+        2.245,
+        1.54,
+        1.015
+      ]
+    }
+  },
+  {
+    "slug": "honda-civic-2019-2021",
+    "file": "honda-civic-2019-2021.glb",
+    "nodes": [
+      "body",
+      "windows",
+      "wheels",
+      "brake_discs",
+      "engine_block",
+      "radiator",
+      "coolant_reservoir",
+      "battery_12v",
+      "alternator",
+      "transmission",
+      "exhaust",
+      "front_suspension",
+      "steering_rack",
+      "interior"
+    ],
+    "polygons": 116594,
+    "vertices": 59207,
+    "bytes": 2833376,
+    "sha256": "7a1796b77bbb9622ed215bc95da1f7cf26081cd52cf8c87d0e840c3f0f351ec8",
+    "bounds": {
+      "min": [
+        -2.27,
+        -0.016,
+        -1.015
+      ],
+      "max": [
+        2.245,
+        1.494,
+        1.015
+      ]
+    }
+  },
+  {
+    "slug": "hyundai-elantra-2021-2023",
+    "file": "hyundai-elantra-2021-2023.glb",
+    "nodes": [
+      "body",
+      "windows",
+      "wheels",
+      "brake_discs",
+      "engine_block",
+      "radiator",
+      "coolant_reservoir",
+      "battery_12v",
+      "alternator",
+      "transmission",
+      "exhaust",
+      "front_suspension",
+      "steering_rack",
+      "interior"
+    ],
+    "polygons": 116594,
+    "vertices": 59207,
+    "bytes": 2833376,
+    "sha256": "53e1d5a20fa5f9e13c700a4364c3b7155158a76e08aa53e3ef6ce32ec4e21793",
+    "bounds": {
+      "min": [
+        -2.293,
+        -0.016,
+        -1.015
+      ],
+      "max": [
+        2.267,
+        1.509,
+        1.015
+      ]
+    }
+  },
+  {
+    "slug": "toyota-camry-2018-2024",
+    "file": "toyota-camry-2018-2024.glb",
+    "nodes": [
+      "body",
+      "windows",
+      "wheels",
+      "brake_discs",
+      "engine_block",
+      "radiator",
+      "coolant_reservoir",
+      "battery_12v",
+      "alternator",
+      "transmission",
+      "exhaust",
+      "front_suspension",
+      "steering_rack",
+      "interior"
+    ],
+    "polygons": 116594,
+    "vertices": 59207,
+    "bytes": 2833388,
+    "sha256": "1e936dc490d69d6807ae739f4e5ab14febd9a569de2b1d6dd13eefa59626ef1f",
+    "bounds": {
+      "min": [
+        -2.384,
+        -0.017,
+        -1.045
+      ],
+      "max": [
+        2.357,
+        1.571,
+        1.045
+      ]
+    }
+  },
+  {
+    "slug": "toyota-yaris-2020-2023",
+    "file": "toyota-yaris-2020-2023.glb",
+    "nodes": [
+      "body",
+      "windows",
+      "wheels",
+      "brake_discs",
+      "engine_block",
+      "radiator",
+      "coolant_reservoir",
+      "battery_12v",
+      "alternator",
+      "transmission",
+      "exhaust",
+      "front_suspension",
+      "steering_rack",
+      "interior"
+    ],
+    "polygons": 116594,
+    "vertices": 59207,
+    "bytes": 2833380,
+    "sha256": "2aecfdd0a4f62befd25ae8b33a1b9ed94d798f0fcce813f2942daae99bd3b8f0",
+    "bounds": {
+      "min": [
+        -1.998,
+        -0.016,
+        -0.964
+      ],
+      "max": [
+        1.976,
+        1.54,
+        0.964
+      ]
+    }
+  },
+  {
+    "slug": "honda-accord-2018-2022",
+    "file": "honda-accord-2018-2022.glb",
+    "nodes": [
+      "body",
+      "windows",
+      "wheels",
+      "brake_discs",
+      "engine_block",
+      "radiator",
+      "coolant_reservoir",
+      "battery_12v",
+      "alternator",
+      "transmission",
+      "exhaust",
+      "front_suspension",
+      "steering_rack",
+      "interior"
+    ],
+    "polygons": 116594,
+    "vertices": 59207,
+    "bytes": 2833380,
+    "sha256": "993a54d26b72ed7bd8a51b9e934456d01fde9567502bef10f1ca3d717e6f15fa",
+    "bounds": {
+      "min": [
+        -2.406,
+        -0.016,
+        -1.056
+      ],
+      "max": [
+        2.38,
+        1.54,
+        1.056
+      ]
+    }
+  },
+  {
+    "slug": "nissan-altima-2019-2023",
+    "file": "nissan-altima-2019-2023.glb",
+    "nodes": [
+      "body",
+      "windows",
+      "wheels",
+      "brake_discs",
+      "engine_block",
+      "radiator",
+      "coolant_reservoir",
+      "battery_12v",
+      "alternator",
+      "transmission",
+      "exhaust",
+      "front_suspension",
+      "steering_rack",
+      "interior"
+    ],
+    "polygons": 116594,
+    "vertices": 59207,
+    "bytes": 2833392,
+    "sha256": "d64594fc8b5dc7964e52ab53404889fa9922f7ae3e40679b92c6bd33e4e3b001",
+    "bounds": {
+      "min": [
+        -2.384,
+        -0.016,
+        -1.045
+      ],
+      "max": [
+        2.357,
+        1.555,
+        1.045
+      ]
+    }
+  },
+  {
+    "slug": "kia-cerato-2019-2023",
+    "file": "kia-cerato-2019-2023.glb",
+    "nodes": [
+      "body",
+      "windows",
+      "wheels",
+      "brake_discs",
+      "engine_block",
+      "radiator",
+      "coolant_reservoir",
+      "battery_12v",
+      "alternator",
+      "transmission",
+      "exhaust",
+      "front_suspension",
+      "steering_rack",
+      "interior"
+    ],
+    "polygons": 116594,
+    "vertices": 59207,
+    "bytes": 2833380,
+    "sha256": "124f0434a3f9890d49ee6563121d7de0b02e336db3b43cab9bc27add60abcee7",
+    "bounds": {
+      "min": [
+        -2.225,
+        -0.016,
+        -1.005
+      ],
+      "max": [
+        2.2,
+        1.54,
+        1.005
+      ]
+    }
+  },
+  {
+    "slug": "hyundai-sonata-2020-2023",
+    "file": "hyundai-sonata-2020-2023.glb",
+    "nodes": [
+      "body",
+      "windows",
+      "wheels",
+      "brake_discs",
+      "engine_block",
+      "radiator",
+      "coolant_reservoir",
+      "battery_12v",
+      "alternator",
+      "transmission",
+      "exhaust",
+      "front_suspension",
+      "steering_rack",
+      "interior"
+    ],
+    "polygons": 116594,
+    "vertices": 59207,
+    "bytes": 2833380,
+    "sha256": "a3fb6da5747c8d529551bdb97baabc118cb93f65de1e5544ddb2ed517cabb011",
+    "bounds": {
+      "min": [
+        -2.406,
+        -0.016,
+        -1.056
+      ],
+      "max": [
+        2.38,
+        1.494,
+        1.056
+      ]
+    }
+  },
+  {
+    "slug": "samsung-rf28r7201sr",
+    "file": "samsung-rf28r7201sr.glb",
+    "nodes": [
+      "cabinet",
+      "doors",
+      "door_seal",
+      "shelves",
+      "compressor",
+      "condenser_coils",
+      "evaporator_coils",
+      "fan",
+      "control_board",
+      "defrost_heater",
+      "thermostat"
+    ],
+    "polygons": 25556,
+    "vertices": 13244,
+    "bytes": 635316,
+    "sha256": "d0baaf4a92d04d5d447d021ac23f99623f0b0cddba76b74871e458925b758983",
+    "bounds": {
+      "min": [
+        -0.493,
+        -1.022,
+        -0.773
+      ],
+      "max": [
+        0.493,
+        1.008,
+        0.139
+      ]
+    }
+  },
+  {
+    "slug": "samsung-rf23m8070sr",
+    "file": "samsung-rf23m8070sr.glb",
+    "nodes": [
+      "cabinet",
+      "doors",
+      "door_seal",
+      "shelves",
+      "compressor",
+      "condenser_coils",
+      "evaporator_coils",
+      "fan",
+      "control_board",
+      "defrost_heater",
+      "thermostat"
+    ],
+    "polygons": 25556,
+    "vertices": 13244,
+    "bytes": 635332,
+    "sha256": "ce71cc91c0102d7d09c3a26a456b161f86586b3f1c6c1c18d232ac23796d0f8c",
+    "bounds": {
+      "min": [
+        -0.463,
+        -0.951,
+        -0.758
+      ],
+      "max": [
+        0.463,
+        0.937,
+        0.136
+      ]
+    }
+  },
+  {
+    "slug": "lg-lrfxs2503s",
+    "file": "lg-lrfxs2503s.glb",
+    "nodes": [
+      "cabinet",
+      "doors",
+      "door_seal",
+      "shelves",
+      "compressor",
+      "condenser_coils",
+      "evaporator_coils",
+      "fan",
+      "control_board",
+      "defrost_heater",
+      "thermostat"
+    ],
+    "polygons": 25556,
+    "vertices": 13244,
+    "bytes": 635344,
+    "sha256": "5571521c3ad37e2736b40dd40b5e442452e4e4140d0c23057874c3087f8bfd86",
+    "bounds": {
+      "min": [
+        -0.468,
+        -0.982,
+        -0.804
+      ],
+      "max": [
+        0.468,
+        0.968,
+        0.145
+      ]
+    }
+  },
+  {
+    "slug": "bosch-b36cd50sns",
+    "file": "bosch-b36cd50sns.glb",
+    "nodes": [
+      "cabinet",
+      "doors",
+      "door_seal",
+      "shelves",
+      "compressor",
+      "condenser_coils",
+      "evaporator_coils",
+      "fan",
+      "control_board",
+      "defrost_heater",
+      "thermostat"
+    ],
+    "polygons": 25556,
+    "vertices": 13244,
+    "bytes": 635332,
+    "sha256": "5503390647045c0fd9b480703ef8cfcdf6f28eff0dda58f64afd7ff6feee49a0",
+    "bounds": {
+      "min": [
+        -0.493,
+        -1.043,
+        -0.796
+      ],
+      "max": [
+        0.493,
+        1.028,
+        0.143
+      ]
+    }
+  },
+  {
+    "slug": "whirlpool-wrs325sdhz",
+    "file": "whirlpool-wrs325sdhz.glb",
+    "nodes": [
+      "cabinet",
+      "doors",
+      "door_seal",
+      "shelves",
+      "compressor",
+      "condenser_coils",
+      "evaporator_coils",
+      "fan",
+      "control_board",
+      "defrost_heater",
+      "thermostat"
+    ],
+    "polygons": 24368,
+    "vertices": 12618,
+    "bytes": 606072,
+    "sha256": "6be0795761db28e0a79cc99a6ed1e91186427f70c743bbbde8d6abfd9da1a26f",
+    "bounds": {
+      "min": [
+        -0.517,
+        -1.022,
+        -0.812
+      ],
+      "max": [
+        0.517,
+        1.008,
+        0.146
+      ]
+    }
+  },
+  {
+    "slug": "lg-lrfws2906s",
+    "file": "lg-lrfws2906s.glb",
+    "nodes": [
+      "cabinet",
+      "doors",
+      "door_seal",
+      "shelves",
+      "compressor",
+      "condenser_coils",
+      "evaporator_coils",
+      "fan",
+      "control_board",
+      "defrost_heater",
+      "thermostat"
+    ],
+    "polygons": 24368,
+    "vertices": 12618,
+    "bytes": 606072,
+    "sha256": "6edebb1d8cf6ee28a65ecb8e4d177e7fe590d750c23b63a618e80c035a4fbef0",
+    "bounds": {
+      "min": [
+        -0.522,
+        -1.022,
+        -0.819
+      ],
+      "max": [
+        0.522,
+        1.008,
+        0.147
+      ]
+    }
+  },
+  {
+    "slug": "haier-hrf-521y",
+    "file": "haier-hrf-521y.glb",
+    "nodes": [
+      "cabinet",
+      "doors",
+      "door_seal",
+      "shelves",
+      "compressor",
+      "condenser_coils",
+      "evaporator_coils",
+      "fan",
+      "control_board",
+      "defrost_heater",
+      "thermostat"
+    ],
+    "polygons": 24368,
+    "vertices": 12618,
+    "bytes": 606064,
+    "sha256": "fa4fc8b1a380c2ab88c620c222eaa5fb94c09a9c24c28b33749a67e58766cdfc",
+    "bounds": {
+      "min": [
+        -0.512,
+        -1.043,
+        -0.804
+      ],
+      "max": [
+        0.512,
+        1.028,
+        0.145
+      ]
+    }
+  },
+  {
+    "slug": "frigidaire-ffht1425vv",
+    "file": "frigidaire-ffht1425vv.glb",
+    "nodes": [
+      "cabinet",
+      "doors",
+      "door_seal",
+      "shelves",
+      "compressor",
+      "condenser_coils",
+      "evaporator_coils",
+      "fan",
+      "control_board",
+      "defrost_heater",
+      "thermostat"
+    ],
+    "polygons": 23816,
+    "vertices": 12330,
+    "bytes": 592536,
+    "sha256": "71265609073b18320c750e4f7305ec3bec8ca62404403643211db3f86a2d882d",
+    "bounds": {
+      "min": [
+        -0.458,
+        -0.92,
+        -0.742
+      ],
+      "max": [
+        0.458,
+        0.907,
+        0.133
+      ]
+    }
+  },
+  {
+    "slug": "whirlpool-wrf535swhz",
+    "file": "whirlpool-wrf535swhz.glb",
+    "nodes": [
+      "cabinet",
+      "doors",
+      "door_seal",
+      "shelves",
+      "compressor",
+      "condenser_coils",
+      "evaporator_coils",
+      "fan",
+      "control_board",
+      "defrost_heater",
+      "thermostat"
+    ],
+    "polygons": 25556,
+    "vertices": 13244,
+    "bytes": 635336,
+    "sha256": "8c813090203a369074d9dfef08ae7df72aaf41744591078bcfe3da5bea15bed3",
+    "bounds": {
+      "min": [
+        -0.493,
+        -1.012,
+        -0.788
+      ],
+      "max": [
+        0.493,
+        0.998,
+        0.142
+      ]
+    }
+  }
+]
