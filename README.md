@@ -80,6 +80,23 @@ Anyone on that network can open the site and register an account, so change the 
 
 Production frontend build: `bun run build` (runs `tsc --noEmit` then Vite). Serve `frontend/dist` from a static host and proxy `/api` and `/static` to the backend.
 
+## GitHub Pages (interface only)
+
+The built frontend is published from the `gh-pages` branch at <https://mrwanahmdjazy-blip.github.io/smart-fix-3d/>.
+
+GitHub Pages serves static files only, so the FastAPI backend does not run there. Sign in, AI diagnosis, history and uploads need the backend; set `VITE_API_BASE_URL` to the public backend URL (ending in `/api/v1`) when building for Pages.
+
+Rebuild and publish the frontend:
+
+```bash
+cd frontend
+bun install
+bun run typecheck
+bun x vite build --base=/smart-fix-3d/
+cp dist/index.html dist/404.html && touch dist/.nojekyll
+# commit the contents of dist/ to the gh-pages branch
+```
+
 ## Environment variables (see `.env.example`)
 
 | Variable | Purpose |
